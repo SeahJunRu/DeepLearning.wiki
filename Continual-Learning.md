@@ -1,0 +1,1 @@
+## Hi this page introduce the learning paradigm of continual learning and the various strategies employed in the development towards this area to enable broader AI 
