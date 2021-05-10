@@ -4,17 +4,17 @@ There is also resources for learning paradigm of Continual Learning.
 
 [Classical Machine Learning](wiki/Classical-Machine-Learning)
 
-[Tree Based Algorithm - Machine Learning](wiki/tree-based-algorithm)
+[Tree Based Algorithm - Machine Learning](wiki/Classical-Machine-Learning-Tree-Based-Algorithm)
 
 [Deep Learning](wiki/Deep-Learning)
 
-[CNN](wiki/CNN)
+[CNN](wiki/Deep-Learning-CNN)
 
-[RNN](wiki/RNN)
+[RNN](wiki/Deep-Learning-RNN)
 
-[Transformer](wiki/Transformer)
+[Transformer](wiki/Deep-Learning-Transformer)
 
-[Attention](wiki/Attention)
+[Attention](wiki/Deep-Learning-Attention)
 
 [Reinforcement Learning](wiki/Reinforcement-Learning)
 
