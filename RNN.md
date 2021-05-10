@@ -1,0 +1,1 @@
+## Hi, this section introduce RNN algorithms and how they work
