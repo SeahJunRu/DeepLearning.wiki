@@ -4,7 +4,7 @@ There is also resources for learning paradigm of Continual Learning.
 
 [Classical Machine Learning](wiki/Classical-Machine-Learning)
 
-[Tree Based Algorithm - Machine Learning](wiki/Classical-Machine-Learning-Tree-Based-Algorithm)
+[Machine Learning - Tree Based Algorithm](wiki/Classical-Machine-Learning-Tree-Based-Algorithm)
 
 [Deep Learning](wiki/Deep-Learning)
 
