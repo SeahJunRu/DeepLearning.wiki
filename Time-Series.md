@@ -1,0 +1,1 @@
+[Seglearn: A Python Package for Learning Sequences and Time Series](https://www.jmlr.org/papers/volume19/18-160/18-160.pdf)
