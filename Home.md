@@ -23,3 +23,5 @@ There is also resources for learning paradigm of Continual Learning.
 [Continual Learning](wiki/Continual-Learning)
 
 [Visualization](wiki/Visualization)
+
+[Graph Algorithm](wiki/Graph-Algorithm)
