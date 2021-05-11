@@ -25,3 +25,6 @@ There is also resources for learning paradigm of Continual Learning.
 [Visualization](wiki/Visualization)
 
 [Graph Algorithm](wiki/Graph-Algorithm)
+
+### Courses
+[edx - Artificial Intelligence Courses](https://www.edx.org/learn/artificial-intelligence)
