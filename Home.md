@@ -6,7 +6,7 @@ There is also resources for learning paradigm of Continual Learning.
 
 [Machine Learning - Tree Based Algorithm](wiki/Classical-Machine-Learning-Tree-Based-Algorithm)
 
-[Time Serie](wiki/Time-Serie)
+[Time Serie](wiki/Time-Series)
 
 [Deep Learning](wiki/Deep-Learning)
 
