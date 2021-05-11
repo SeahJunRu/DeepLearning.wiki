@@ -21,3 +21,5 @@ There is also resources for learning paradigm of Continual Learning.
 [Reinforcement Learning](wiki/Reinforcement-Learning)
 
 [Continual Learning](wiki/Continual-Learning)
+
+[Visualization](wiki/Visualization)
