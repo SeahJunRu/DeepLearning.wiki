@@ -2,8 +2,10 @@
 
 [Adversarial Continual Learning](https://paperswithcode.com/paper/adversarial-continual-learning)
 
-[Adversarial Continual Learning](https://arxiv.org/pdf/2003.09553v2.pdf)
-
 [Adversarial Continual Learning - Official PyTorch implementation of the Adversarial Continual Learning at ECCV 2020](https://github.com/facebookresearch/Adversarial-Continual-Learning)
 
 [Continual Learning with Bayesian Neural Networks for Non-Stationary Data](https://openreview.net/forum?id=SJlsFpVtDB)
+
+[A continual learning survey: Defying forgetting in classification tasks](https://arxiv.org/pdf/1909.08383.pdf)
+
+[Continual Lifelong Learning with Neural Networks: A Review](https://arxiv.org/pdf/1802.07569.pdf)
